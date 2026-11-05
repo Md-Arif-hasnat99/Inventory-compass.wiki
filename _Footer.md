@@ -1,0 +1,1 @@
+Inventory Compass - Apache License 2.0 - [Repository](https://github.com/Md-Arif-hasnat99/Inventory-compass)
